@@ -16,3 +16,6 @@ unit_tests
 .*.cmd
 modules.order
 Module.symvers
+
+# Local semantic-search index
+.sindexer/
